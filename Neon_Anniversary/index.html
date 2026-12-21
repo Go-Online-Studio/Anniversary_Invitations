@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Aarav &amp; Meera — 6th Anniversary Neon Invitation</title>
+  <meta name="description" content="6 Years. Still Glowing. Join Aarav & Meera to celebrate their 6th Anniversary on 12 December 2026 at 7:00 PM.">
+  <meta name="theme-color" content="#05020d">
+
+  <!-- Open Graph Preview -->
+  <meta property="og:title" content="Aarav & Meera — 6th Anniversary">
+  <meta property="og:description" content="6 Years. Still Glowing. 12 DEC 2026 • 7:00 PM">
+  <meta property="og:image" content="images/Sec1.webp">
+  <meta property="og:type" content="website">
+
+  <!-- Preconnect & DNS-Prefetch High-Priority Origins -->
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+  <link rel="dns-prefetch" href="https://res.cloudinary.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- High-Priority Preloads for First View & Intro -->
+  <link rel="preload" href="images/vlcsnap-2026-12-21-17h46m59s766.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="images/Sec1.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="images/Glass_Effect.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="https://res.cloudinary.com/dticzwbrv/video/upload/v1797855683/Crystal_Heart_Bursting_Into_Light_Ad834fea_oyhv8f.mp4" as="video" type="video/mp4" fetchpriority="high">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@1,500;1,600&display=swap" as="style">
+
+  <!-- Google Fonts: Neon Script, Bold Italic Display, Quote Italic & Body Sans -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@1,500;1,600&display=swap">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Non-blocking Fancybox 5 Lightbox CSS (Section 3 Moments Gallery) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"></noscript>
+</head>
+<body>
+
+  <!-- =========================================================
+       0a. HIDDEN SVG BUMP-MAP FILTER (Textured Glass Refraction)
+       Uses tiled images/Glass_Effect.webp for variable-aspect cqw cards
+       ========================================================= -->
+  <svg width="0" height="0" style="position: absolute; pointer-events: none;" aria-hidden="true">
+    <defs>
+      <filter id="glass-bump-map" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+        <!-- 1. Tile seamless glass texture so it never stretches across variable-aspect cards -->
+        <feImage
+          href="images/Glass_Effect.webp"
+          x="0"
+          y="0"
+          width="240"
+          height="240"
+          preserveAspectRatio="xMidYMid slice"
+          result="bumpTile"
+        />
+        <feTile in="bumpTile" result="bumpMap" />
+
+        <!-- 2. Smooth the bump map so refraction warp stays silky, not jagged -->
+        <feGaussianBlur in="bumpMap" stdDeviation="1.2" result="smoothMap" />
+
+        <!-- 3. Displace the backdrop pixels behind the glass surface -->
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="smoothMap"
+          scale="16"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       0. MINIMAL CYBERPUNK PRELOADER (Tracks 5 Assets, Max 3s)
+       ========================================================= -->
+  <div id="minimal-loader" role="status" aria-live="polite" aria-label="Loading invitation">
+    <div class="minimal-loader-inner">
+      <div class="loader-monogram">A &amp; M</div>
+      <div class="loader-spinner" aria-hidden="true"></div>
+      <p class="loader-label">6th Anniversary</p>
+      <div class="loader-progress-track">
+        <div class="loader-progress-bar" id="loader-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       1. LANDSCAPE ORIENTATION WARNING
+       Shown only when orientation is landscape & max-height: 500px
+       ========================================================= -->
+  <aside id="landscape-warning" role="alert" aria-live="assertive">
+    <svg class="lw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="5" y="2" width="14" height="20" rx="2.5" ry="2.5"></rect>
+      <line x1="12" y1="18" x2="12.01" y2="18"></line>
+    </svg>
+    <h2 class="lw-title">Rotate to Portrait</h2>
+    <p class="lw-text">This neon anniversary invitation is designed for vertical mobile viewing only. Please rotate your device upright to continue.</p>
+  </aside>
+
+  <!-- =========================================================
+       2. GLOBAL AMBIENT CANVAS (Diagonal Neon Rain & Glowing Petals)
+       ========================================================= -->
+  <canvas id="global-petals" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       3. INTRO VIDEO LAYER & FULL-SCREEN TAP-TO-OPEN OVERLAY
+       ========================================================= -->
+  <div id="intro-layer" aria-label="Intro Video Invitation">
+    <video id="intro-video" playsinline webkit-playsinline preload="auto" poster="images/vlcsnap-2026-12-21-17h46m59s766.webp">
+      <source src="https://res.cloudinary.com/dticzwbrv/video/upload/v1797855683/Crystal_Heart_Bursting_Into_Light_Ad834fea_oyhv8f.mp4" type="video/mp4">
+    </video>
+
+    <div class="intro-tap-screen" id="tap-screen" role="button" tabindex="0" aria-label="Tap anywhere to open invitation">
+      <div class="intro-tap-inner">
+        <p class="intro-subtitle">SIX YEARS. STILL GLOWING.</p>
+        <h1 class="intro-names">Aarav &amp; Meera</h1>
+        <p class="intro-anniv-tag">6th Anniversary</p>
+        <span class="btn-tap-begin" aria-hidden="true">
+          <span>Tap to Open Invitation</span>
+        </span>
+        <p class="intro-footnote">Please turn on your sound for the best experience</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       4. MAIN MOBILE-FIRST INVITATION CONTAINER (#app)
+       Max width 480px, container-type: inline-size (cqw sizing)
+       ========================================================= -->
+  <main id="app">
+
+    <!-- =======================================================
+         SECTION 1: HERO COVER (Full Visible Viewport Height)
+         Background: images/Sec1.webp
+         ======================================================= -->
+    <section id="sec-hero" class="hero-section" aria-label="Aarav and Meera 6th Anniversary Hero">
+      <img src="images/Sec1.webp" alt="Rainy neon cityscape background" class="sec-bg sec-bg-hero" loading="eager" fetchpriority="high" decoding="async">
+
+      <div class="hero-content">
+        <div class="hero-tilt-stack">
+          <!-- Couple Names -->
+          <p class="hero-couple-names reveal">Aarav &amp; Meera</p>
+
+          <!-- Stepped Dual-Tone Neon "6th Anniversary" Badge Box -->
+          <div class="hero-badge-wrap reveal" aria-label="6th Anniversary">
+            <svg class="hero-badge-svg" viewBox="0 0 380 128" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="heroBadgeGrad" x1="0%" y1="65%" x2="100%" y2="35%">
+                  <stop offset="0%" stop-color="#ff2bb7"/>
+                  <stop offset="48%" stop-color="#d526ff"/>
+                  <stop offset="70%" stop-color="#2c82ff"/>
+                  <stop offset="100%" stop-color="#00e5ff"/>
+                </linearGradient>
+                <filter id="neonBadgeGlow" x="-15%" y="-25%" width="130%" height="150%">
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="4.5" result="blur1"/>
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="9" result="blur2"/>
+                  <feMerge>
+                    <feMergeNode in="blur2"/>
+                    <feMergeNode in="blur1"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+              <!-- Outer Neon Glow Path -->
+              <path d="M 38 112 L 342 112 Q 368 112 368 86 L 368 70 Q 368 44 342 44 L 284 44 C 276 44 274 16 246 16 L 134 16 C 106 16 104 44 96 44 L 38 44 Q 12 44 12 70 L 12 86 Q 12 112 38 112 Z"
+                    fill="rgba(10, 4, 30, 0.56)"
+                    stroke="url(#heroBadgeGrad)"
+                    stroke-width="4"
+                    filter="url(#neonBadgeGlow)"/>
+              <!-- Crisp White-Hot Inner Edge -->
+              <path d="M 38 112 L 342 112 Q 368 112 368 86 L 368 70 Q 368 44 342 44 L 284 44 C 276 44 274 16 246 16 L 134 16 C 106 16 104 44 96 44 L 38 44 Q 12 44 12 70 L 12 86 Q 12 112 38 112 Z"
+                    fill="none"
+                    stroke="rgba(255,255,255,0.65)"
+                    stroke-width="1.2"/>
+            </svg>
+            <div class="hero-badge-text">
+              <span class="badge-sixth">6th</span>
+              <span class="badge-anniv">Anniversary</span>
+            </div>
+          </div>
+
+          <!-- 3-Line Slanted Neon Display Headline -->
+          <h1 class="hero-headline reveal">
+            <span class="hl-line">6 YEARS.</span>
+            <span class="hl-line">STILL</span>
+            <span class="hl-line">GLOWING.</span>
+          </h1>
+        </div>
+
+        <!-- Glowing Neon Heartbeat EKG Divider -->
+        <div class="hero-heartbeat-wrap reveal" aria-hidden="true">
+          <svg class="hero-heartbeat-svg" viewBox="0 0 420 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ekgHeroGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+                <stop offset="0%" stop-color="#ff1ead" stop-opacity="0"/>
+                <stop offset="18%" stop-color="#ff2bb7"/>
+                <stop offset="50%" stop-color="#ff175c"/>
+                <stop offset="82%" stop-color="#ff2bb7"/>
+                <stop offset="100%" stop-color="#ff1ead" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="heartGlowHero" x="-20%" y="-40%" width="140%" height="180%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="b1"/>
+                <feGaussianBlur in="SourceGraphic" stdDeviation="7.5" result="b2"/>
+                <feMerge>
+                  <feMergeNode in="b2"/>
+                  <feMergeNode in="b1"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Flowing Left & Right Pulse Lines -->
+            <path d="M 12 48 C 68 50 96 34 148 34 L 172 34"
+                  stroke="url(#ekgHeroGrad)" stroke-width="3.2" stroke-linecap="round" filter="url(#heartGlowHero)"/>
+            <path d="M 248 34 L 272 34 C 316 34 344 18 408 18"
+                  stroke="url(#ekgHeroGrad)" stroke-width="3.2" stroke-linecap="round" filter="url(#heartGlowHero)"/>
+            <!-- Center Glowing Neon Heart -->
+            <path d="M 210 70 C 208 68 172 46 172 26 C 172 13 182 6 193 6 C 201 6 207 11 210 17 C 213 11 219 6 227 6 C 238 6 248 13 248 26 C 248 46 212 68 210 70 Z"
+                  fill="rgba(255, 20, 96, 0.14)"
+                  stroke="#ff1e5e" stroke-width="4.2" stroke-linejoin="round" filter="url(#heartGlowHero)"/>
+            <path d="M 210 70 C 208 68 172 46 172 26 C 172 13 182 6 193 6 C 201 6 207 11 210 17 C 213 11 219 6 227 6 C 238 6 248 13 248 26 C 248 46 212 68 210 70 Z"
+                  fill="none" stroke="rgba(255, 240, 245, 0.9)" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <!-- Date & Time Neon Glass Pill -->
+        <div class="hero-date-pill neon-border neon-glass reveal">
+          <span class="hero-date-text">12 DEC 2026</span>
+          <span class="hero-date-bullet" aria-hidden="true">•</span>
+          <span class="hero-date-text">7:00 PM</span>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator (Anchored cleanly at bottom, hidden until post-intro) -->
+      <div id="scroll-indicator" class="scroll-indicator" role="button" tabindex="0" aria-label="Scroll to explore our story">
+        <span>Scroll to Explore</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 2: OUR STORY (Strictly 9:16)
+         Background: images/Sec2.webp
+         ======================================================= -->
+    <section id="sec-quote" class="anniv-section" aria-label="Our Story">
+      <img src="images/Sec2.webp" alt="Rainy neon alleyway background" class="sec-bg" loading="lazy" decoding="async">
+
+      <!-- Tilted Bracketed Header: [ OUR STORY ] -->
+      <div class="section-header-bracket story-header reveal">
+        <span class="neon-bracket bracket-left" aria-hidden="true"></span>
+        <h2 class="section-display-title">
+          <span>OUR</span>
+          <span>STORY</span>
+        </h2>
+        <span class="neon-bracket bracket-right" aria-hidden="true"></span>
+      </div>
+
+      <!-- Frosted Stippled Neon Glass Card (aligned above baked-in Sec2 reflection rim) -->
+      <article class="story-glass-card frosted-neon-card neon-glass-refract reveal">
+        <div class="story-ambient-glow story-glow-cyan" aria-hidden="true"></div>
+        <div class="story-ambient-glow story-glow-pink" aria-hidden="true"></div>
+
+        <div class="story-card-inner">
+          <p class="story-quote-p">Six years in, and you’re still my favorite light in the city.</p>
+          <p class="story-quote-p story-quote-second">Let’s make tonight unforgettable.</p>
+
+          <!-- Bottom Heartbeat EKG Line -->
+          <div class="story-ekg-wrap" aria-hidden="true">
+            <svg class="story-ekg-svg" viewBox="0 0 360 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="storyEkgGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+                  <stop offset="0%" stop-color="#ff2bb7" stop-opacity="0"/>
+                  <stop offset="20%" stop-color="#ff2bb7"/>
+                  <stop offset="50%" stop-color="#ff1ead"/>
+                  <stop offset="80%" stop-color="#ff2bb7"/>
+                  <stop offset="100%" stop-color="#ff2bb7" stop-opacity="0"/>
+                </linearGradient>
+                <filter id="storyHeartGlow" x="-20%" y="-40%" width="140%" height="180%">
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="s1"/>
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="6.5" result="s2"/>
+                  <feMerge>
+                    <feMergeNode in="s2"/>
+                    <feMergeNode in="s1"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+              <!-- Left EKG -->
+              <path d="M 8 42 L 64 42 L 74 35 L 82 48 L 90 29 L 98 46 L 106 42 L 146 42"
+                    stroke="url(#storyEkgGrad)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#storyHeartGlow)"/>
+              <!-- Right EKG -->
+              <path d="M 214 42 L 254 42 L 262 35 L 270 49 L 278 28 L 286 46 L 294 42 L 352 42"
+                    stroke="url(#storyEkgGrad)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#storyHeartGlow)"/>
+              <!-- Central Neon Heart -->
+              <path d="M 180 68 C 178 66 144 45 144 26 C 144 13 154 6 164 6 C 172 6 177 11 180 17 C 183 11 188 6 196 6 C 206 6 216 13 216 26 C 216 45 182 66 180 68 Z"
+                    fill="rgba(255, 30, 173, 0.14)"
+                    stroke="#ff1ead" stroke-width="3.6" stroke-linejoin="round" filter="url(#storyHeartGlow)"/>
+              <path d="M 180 68 C 178 66 144 45 144 26 C 144 13 154 6 164 6 C 172 6 177 11 180 17 C 183 11 188 6 196 6 C 206 6 216 13 216 26 C 216 45 182 66 180 68 Z"
+                    fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1.2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =======================================================
+         SECTION 3: MOMENTS / GALLERY (Strictly 9:16)
+         Background: images/Sec3.webp (All 3 neon frames built in HTML/CSS)
+         Place your photos at: images/photo1.webp, photo2.webp, photo3.webp
+         ======================================================= -->
+    <section id="sec-gallery" class="anniv-section" aria-label="Moments Gallery">
+      <img src="images/Sec3.webp" alt="Cyberpunk synthwave city grid background" class="sec-bg" loading="lazy" decoding="async">
+
+      <!-- Header: [ MOMENTS ] -->
+      <div class="section-header-bracket moments-header reveal">
+        <span class="neon-bracket bracket-cyan-left" aria-hidden="true"></span>
+        <div class="moments-title-wrap">
+          <h2 class="section-display-title title-single">MOMENTS</h2>
+          <svg class="title-swoosh-pink" viewBox="0 0 260 20" fill="none" aria-hidden="true">
+            <path d="M 12 15 Q 130 2 248 11" stroke="#ff1ead" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 12 15 Q 130 2 248 11" stroke="rgba(255,255,255,0.75)" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="neon-bracket bracket-cyan-right" aria-hidden="true"></span>
+      </div>
+
+      <!-- 3 Overlapping Tilted Neon Photo Frames -->
+      <div class="moments-collage">
+        <!-- Frame 1: Top-Left Square-ish (-6deg) -->
+        <a href="images/photo1.webp" class="moment-frame moment-frame-1 neon-border reveal" data-fancybox="gallery" data-caption="Moments — 6 Years of City Lights &amp; Laughter" aria-label="Open moment photo 1 in full view">
+          <img src="images/photo1.webp" alt="Anniversary Moment 1" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2.5"></rect>
+              <circle cx="8.5" cy="9.5" r="1.5"></circle>
+              <path d="M21 15l-5-5L5 20"></path>
+            </svg>
+            <span>photo1.webp</span>
+          </div>
+        </a>
+
+        <!-- Frame 2: Top-Right Square-ish (+7deg) -->
+        <a href="images/photo2.webp" class="moment-frame moment-frame-2 neon-border reveal" data-fancybox="gallery" data-caption="Moments — Every Memory Shines Brighter Together" aria-label="Open moment photo 2 in full view">
+          <img src="images/photo2.webp" alt="Anniversary Moment 2" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2.5"></rect>
+              <circle cx="8.5" cy="9.5" r="1.5"></circle>
+              <path d="M21 15l-5-5L5 20"></path>
+            </svg>
+            <span>photo2.webp</span>
+          </div>
+        </a>
+
+        <!-- Frame 3: Bottom Wide Landscape (-1deg) -->
+        <a href="images/photo3.webp" class="moment-frame moment-frame-3 neon-border reveal" data-fancybox="gallery" data-caption="Moments — Still Glowing After Six Incredible Years" aria-label="Open moment photo 3 in full view">
+          <img src="images/photo3.webp" alt="Anniversary Moment 3" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2.5"></rect>
+              <circle cx="8.5" cy="9.5" r="1.5"></circle>
+              <path d="M21 15l-5-5L5 20"></path>
+            </svg>
+            <span>photo3.webp</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- One-Time Animated "Tap to open" Hint Badge -->
+      <div class="gallery-tap-hint neon-border" id="gallery-tap-hint" role="button" tabindex="0" aria-label="Tap any frame to open photo gallery">
+        <span class="tap-hint-dot" aria-hidden="true"></span>
+        <span class="tap-hint-text">Tap to open</span>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 4: RUN OF SHOW / TIMELINE (Strictly 9:16)
+         Background: images/Sec4.webp
+         ======================================================= -->
+    <section id="sec-timeline" class="anniv-section" aria-label="Run of Show Timeline">
+      <img src="images/Sec4.webp" alt="Rainy neon night street background" class="sec-bg" loading="lazy" decoding="async">
+
+      <!-- Header: [ RUN OF SHOW ] -->
+      <div class="section-header-bracket timeline-header reveal">
+        <span class="neon-bracket bracket-left" aria-hidden="true"></span>
+        <h2 class="section-display-title">
+          <span>RUN OF</span>
+          <span>SHOW</span>
+        </h2>
+        <span class="neon-bracket bracket-right" aria-hidden="true"></span>
+      </div>
+
+      <!-- Vertical Connector Track + 4 Neon Event Cards -->
+      <div class="timeline-stage">
+        <!-- Continuous vertical glowing neon line with 4 node dots aligned to card centers -->
+        <div class="timeline-track" aria-hidden="true">
+          <div class="timeline-line"></div>
+          <span class="timeline-node node-1"></span>
+          <span class="timeline-node node-2"></span>
+          <span class="timeline-node node-3"></span>
+          <span class="timeline-node node-4"></span>
+        </div>
+
+        <ol class="timeline-cards">
+          <!-- Card 1: 4:00 PM Doors Open -->
+          <li class="timeline-card neon-glass-row neon-glass neon-border reveal">
+            <div class="row-icon-box" aria-hidden="true">
+              <!-- Open Door Neon SVG -->
+              <svg class="neon-svg-icon icon-pink" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10 H48 V54 H18"/>
+                <path d="M18 10 L39 14 V50 L18 54 Z"/>
+                <circle cx="33" cy="33" r="1.8" fill="currentColor" stroke="none"/>
+                <line x1="12" y1="54" x2="52" y2="54"/>
+              </svg>
+            </div>
+            <span class="row-divider" aria-hidden="true"></span>
+            <div class="row-copy">
+              <span class="timeline-time">4:00 PM</span>
+              <span class="timeline-label">Doors Open</span>
+            </div>
+          </li>
+
+          <!-- Card 2: 5:00 PM Neon Cocktails -->
+          <li class="timeline-card neon-glass-row neon-glass neon-border reveal">
+            <div class="row-icon-box" aria-hidden="true">
+              <!-- Martini Cocktail Neon SVG -->
+              <svg class="neon-svg-icon icon-pink" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="14,16 50,16 32,36"/>
+                <line x1="32" y1="36" x2="32" y2="53"/>
+                <line x1="21" y1="53" x2="43" y2="53"/>
+                <line x1="38" y1="22" x2="47" y2="9"/>
+                <circle cx="36" cy="24" r="2.6"/>
+              </svg>
+            </div>
+            <span class="row-divider" aria-hidden="true"></span>
+            <div class="row-copy">
+              <span class="timeline-time">5:00 PM</span>
+              <span class="timeline-label">Neon Cocktails</span>
+            </div>
+          </li>
+
+          <!-- Card 3: 7:00 PM Dinner Service -->
+          <li class="timeline-card neon-glass-row neon-glass neon-border reveal">
+            <div class="row-icon-box" aria-hidden="true">
+              <!-- Serving Cloche Neon SVG -->
+              <svg class="neon-svg-icon icon-pink" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 41 C12 28 21 20 32 20 C43 20 52 28 52 41 Z"/>
+                <path d="M18 39 C19 31 24 26 30 25" stroke-width="2"/>
+                <circle cx="32" cy="15.5" r="3"/>
+                <line x1="8" y1="45" x2="56" y2="45"/>
+                <path d="M12 45 L16 49 H48 L52 45"/>
+              </svg>
+            </div>
+            <span class="row-divider" aria-hidden="true"></span>
+            <div class="row-copy">
+              <span class="timeline-time">7:00 PM</span>
+              <span class="timeline-label">Dinner Service</span>
+            </div>
+          </li>
+
+          <!-- Card 4: 9:00 PM Dance Floor -->
+          <li class="timeline-card neon-glass-row neon-glass neon-border reveal">
+            <div class="row-icon-box" aria-hidden="true">
+              <!-- Disco Ball + Sparkle Neon SVG -->
+              <svg class="neon-svg-icon icon-pink" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="30" y1="7" x2="30" y2="16"/>
+                <circle cx="30" cy="36" r="18"/>
+                <ellipse cx="30" cy="36" rx="9" ry="18"/>
+                <line x1="30" y1="18" x2="30" y2="54"/>
+                <line x1="12" y1="36" x2="48" y2="36"/>
+                <line x1="15" y1="27" x2="45" y2="27"/>
+                <line x1="15" y1="45" x2="45" y2="45"/>
+                <!-- Sparkle -->
+                <path d="M51 11 L52.6 15.4 L57 17 L52.6 18.6 L51 23 L49.4 18.6 L45 17 L49.4 15.4 Z" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <span class="row-divider" aria-hidden="true"></span>
+            <div class="row-copy">
+              <span class="timeline-time">9:00 PM</span>
+              <span class="timeline-label">Dance Floor</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 5: FIND US / VENUE (Strictly 9:16)
+         Background: images/Sec5.webp
+         ======================================================= -->
+    <section id="sec-venue" class="anniv-section" aria-label="Find Us Venue Details">
+      <img src="images/Sec5.webp" alt="Rainy neon reflection street background" class="sec-bg" loading="lazy" decoding="async">
+
+      <!-- Tilted "FIND US" Header with Curved Glowing Cyan Swoosh -->
+      <div class="venue-header reveal">
+        <h2 class="venue-display-title">FIND US</h2>
+        <svg class="venue-swoosh-svg" viewBox="0 0 320 26" fill="none" aria-hidden="true">
+          <defs>
+            <filter id="swooshCyanGlow" x="-10%" y="-80%" width="120%" height="260%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="b1"/>
+              <feMerge>
+                <feMergeNode in="b1"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <path d="M 14 21 Q 160 2 306 10" stroke="#00e5ff" stroke-width="3.6" stroke-linecap="round" filter="url(#swooshCyanGlow)"/>
+          <path d="M 14 21 Q 160 2 306 10" stroke="#eaffff" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 3 Stacked Horizontal Rounded Neon Glass Cards -->
+      <div class="venue-cards-stack">
+        <!-- Card 1: Address (Clickable Google Maps Link with Overlapping Map Pin) -->
+        <div class="venue-address-wrap reveal">
+          <!-- Glowing Hot-Pink Map Pin overlapping top-center border edge -->
+          <div class="venue-pin-overlay" aria-hidden="true">
+            <svg class="venue-pin-svg" viewBox="0 0 64 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <filter id="pinNeonGlow" x="-30%" y="-25%" width="160%" height="155%">
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="p1"/>
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="p2"/>
+                  <feMerge>
+                    <feMergeNode in="p2"/>
+                    <feMergeNode in="p1"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+              <path d="M32 72 C32 72 56 47 56 28 C56 14.7 45.3 4 32 4 C18.7 4 8 14.7 8 28 C8 47 32 72 32 72 Z"
+                    fill="rgba(22, 4, 28, 0.72)" stroke="#ff1ead" stroke-width="4.2" stroke-linejoin="round" filter="url(#pinNeonGlow)"/>
+              <circle cx="32" cy="28" r="10.5" stroke="#ff1ead" stroke-width="3.6" filter="url(#pinNeonGlow)"/>
+              <path d="M32 72 C32 72 56 47 56 28 C56 14.7 45.3 4 32 4 C18.7 4 8 14.7 8 28 C8 47 32 72 32 72 Z"
+                    fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.3" stroke-linejoin="round"/>
+              <circle cx="32" cy="28" r="10.5" stroke="rgba(255,255,255,0.85)" stroke-width="1.1"/>
+            </svg>
+          </div>
+
+          <a href="https://maps.google.com/?q=123+Celebration+Lane,+Your+City,+ST+12345"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="venue-card venue-card-address neon-border neon-glass-refract"
+             aria-label="Open 123 Celebration Lane, Your City, ST 12345 in Google Maps">
+            <p class="venue-address-line">123 Celebration Lane,</p>
+            <p class="venue-address-line">Your City, ST 12345</p>
+            <span class="venue-map-cue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Card 2: Parking -->
+        <div class="venue-card neon-glass-row neon-glass neon-border reveal">
+          <div class="row-icon-box" aria-hidden="true">
+            <!-- Car Front-View Neon SVG -->
+            <svg class="neon-svg-icon icon-pink" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 28 L21 16 C22 14 24 13 26 13 H38 C40 13 42 14 43 16 L48 28"/>
+              <rect x="11" y="28" width="42" height="17" rx="5"/>
+              <path d="M16 45 V51 H23 V45"/>
+              <path d="M41 45 V51 H48 V45"/>
+              <circle cx="20" cy="36.5" r="2.6"/>
+              <circle cx="44" cy="36.5" r="2.6"/>
+              <line x1="27" y1="36.5" x2="37" y2="36.5"/>
+              <line x1="12" y1="27" x2="8" y2="25"/>
+              <line x1="52" y1="27" x2="56" y2="25"/>
+            </svg>
+          </div>
+          <span class="row-divider" aria-hidden="true"></span>
+          <div class="row-copy">
+            <h3 class="venue-row-title">Parking</h3>
+            <p class="venue-row-desc">Free parking on-site</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Accommodation -->
+        <div class="venue-card neon-glass-row neon-glass neon-border reveal">
+          <div class="row-icon-box" aria-hidden="true">
+            <!-- Hotel Bed Neon SVG -->
+            <svg class="neon-svg-icon icon-pink" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="10" y1="16" x2="10" y2="50"/>
+              <line x1="54" y1="29" x2="54" y2="50"/>
+              <line x1="10" y1="41" x2="54" y2="41"/>
+              <rect x="16" y="25" width="12" height="7" rx="2.5"/>
+              <path d="M10 34 H54"/>
+              <path d="M31 34 V28 C31 26 33 25 35 25 H49 C51.8 25 54 27.2 54 30 V34"/>
+            </svg>
+          </div>
+          <span class="row-divider" aria-hidden="true"></span>
+          <div class="row-copy">
+            <h3 class="venue-row-title">Accommodation</h3>
+            <p class="venue-row-desc">Nearby hotels available</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 6: YOU IN? / RSVP FORM (Strictly 9:16)
+         Background: images/Sec6.webp
+         ======================================================= -->
+    <section id="sec-rsvp" class="anniv-section" aria-label="RSVP Form">
+      <img src="images/Sec6.webp" alt="Rainy neon city skyline background" class="sec-bg" loading="lazy" decoding="async">
+
+      <!-- Header: [ YOU IN? ] -->
+      <div class="section-header-bracket rsvp-header reveal">
+        <span class="neon-bracket bracket-cyan-left" aria-hidden="true"></span>
+        <div class="rsvp-title-wrap">
+          <h2 class="section-display-title title-single">YOU IN?</h2>
+          <svg class="title-swoosh-pink swoosh-rsvp" viewBox="0 0 240 20" fill="none" aria-hidden="true">
+            <path d="M 10 16 Q 120 2 230 10" stroke="#ff1ead" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 10 16 Q 120 2 230 10" stroke="rgba(255,255,255,0.75)" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="neon-bracket bracket-cyan-right" aria-hidden="true"></span>
+      </div>
+
+      <!-- Double Overlapping Neon Hearts + Large Frosted Glass RSVP Card -->
+      <div class="rsvp-card-wrapper reveal">
+        <!-- Double Hearts straddling top-center border edge -->
+        <div class="rsvp-hearts-badge" aria-hidden="true">
+          <svg class="rsvp-hearts-svg" viewBox="0 0 132 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="dualHeartPink" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="h1"/>
+                <feGaussianBlur in="SourceGraphic" stdDeviation="6.5" result="h2"/>
+                <feMerge>
+                  <feMergeNode in="h2"/>
+                  <feMergeNode in="h1"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+              <filter id="dualHeartCyan" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="c1"/>
+                <feGaussianBlur in="SourceGraphic" stdDeviation="6.5" result="c2"/>
+                <feMerge>
+                  <feMergeNode in="c2"/>
+                  <feMergeNode in="c1"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Right Cyan/Blue Heart (slightly behind) -->
+            <path d="M84 62 C82 60 58 43 58 29 C58 19 65 13 73 13 C79 13 82 17 84 21 C86 17 89 13 95 13 C103 13 110 19 110 29 C110 43 86 60 84 62 Z"
+                  fill="rgba(5, 16, 40, 0.55)" stroke="#00e5ff" stroke-width="3.6" stroke-linejoin="round" filter="url(#dualHeartCyan)"/>
+            <path d="M84 62 C82 60 58 43 58 29 C58 19 65 13 73 13 C79 13 82 17 84 21 C86 17 89 13 95 13 C103 13 110 19 110 29 C110 43 86 60 84 62 Z"
+                  fill="none" stroke="rgba(235,255,255,0.9)" stroke-width="1.2" stroke-linejoin="round"/>
+            <!-- Left Magenta/Pink Heart (in front) -->
+            <path d="M48 64 C46 62 18 42 18 26 C18 14 27 7 36 7 C42 7 46 11 48 16 C50 11 54 7 60 7 C69 7 78 14 78 26 C78 42 50 62 48 64 Z"
+                  fill="rgba(26, 4, 34, 0.65)" stroke="#ff1ead" stroke-width="4" stroke-linejoin="round" filter="url(#dualHeartPink)"/>
+            <path d="M48 64 C46 62 18 42 18 26 C18 14 27 7 36 7 C42 7 46 11 48 16 C50 11 54 7 60 7 C69 7 78 14 78 26 C78 42 50 62 48 64 Z"
+                  fill="none" stroke="rgba(255,245,252,0.92)" stroke-width="1.3" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <form class="rsvp-form-card frosted-neon-card neon-glass-refract" id="rsvp-form" novalidate>
+          <!-- Subtle ambient pink/cyan glass blooms -->
+          <div class="rsvp-ambient-glow rsvp-glow-pink" aria-hidden="true"></div>
+          <div class="rsvp-ambient-glow rsvp-glow-cyan" aria-hidden="true"></div>
+
+          <!-- Name Input -->
+          <div class="form-row">
+            <label for="rsvp-name" class="field-label">Name</label>
+            <div class="input-capsule neon-border neon-glass" id="capsule-rsvp-name">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4"></circle>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+                </svg>
+              </span>
+              <input type="text" id="rsvp-name" class="form-input" placeholder="Your Full Name" autocomplete="name" required>
+              <span class="capsule-status-icon" aria-hidden="true"></span>
+              <div class="input-tooltip" id="tooltip-rsvp-name" role="alert" aria-live="polite">Please enter your full name (at least 2 characters).</div>
+            </div>
+          </div>
+
+          <!-- Phone Number Input -->
+          <div class="form-row">
+            <label for="rsvp-phone" class="field-label">Phone Number</label>
+            <div class="input-capsule neon-border neon-glass" id="capsule-rsvp-phone">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <input type="tel" id="rsvp-phone" class="form-input" placeholder="Your Phone Number" autocomplete="tel" required>
+              <span class="capsule-status-icon" aria-hidden="true"></span>
+              <div class="input-tooltip" id="tooltip-rsvp-phone" role="alert" aria-live="polite">Please enter a valid phone number (7+ digits).</div>
+            </div>
+          </div>
+
+          <!-- Will You Attend? Radio Pills -->
+          <div class="form-row">
+            <span class="field-label" id="attend-label">Will you attend?</span>
+            <div class="attendance-radio-group" role="radiogroup" aria-labelledby="attend-label">
+              <label class="radio-chip active" id="chip-accept">
+                <input type="radio" name="attendance" value="accept" checked>
+                <span class="radio-indicator" aria-hidden="true"></span>
+                <span class="radio-label">Joyfully Accept</span>
+              </label>
+
+              <label class="radio-chip" id="chip-decline">
+                <input type="radio" name="attendance" value="decline">
+                <span class="radio-indicator" aria-hidden="true"></span>
+                <span class="radio-label">Regretfully Decline</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Number of Guests (kept visible & disabled on Decline) -->
+          <div class="form-row" id="guests-row">
+            <label for="rsvp-guests" class="field-label">Number of Guests</label>
+            <div class="input-capsule neon-border neon-glass" id="capsule-rsvp-guests">
+              <input type="number" id="rsvp-guests" class="form-input form-input-guests" value="2" min="1" max="10" step="1" inputmode="numeric">
+              <span class="capsule-status-icon status-icon-guests" aria-hidden="true"></span>
+              <div class="guest-stepper" aria-hidden="false">
+                <button type="button" class="stepper-btn stepper-up" id="btn-guests-up" aria-label="Increase guests">
+                  <svg viewBox="0 0 12 8" fill="currentColor" aria-hidden="true"><polygon points="6,0 12,8 0,8"/></svg>
+                </button>
+                <button type="button" class="stepper-btn stepper-down" id="btn-guests-down" aria-label="Decrease guests">
+                  <svg viewBox="0 0 12 8" fill="currentColor" aria-hidden="true"><polygon points="0,0 12,0 6,8"/></svg>
+                </button>
+              </div>
+              <div class="input-tooltip" id="tooltip-rsvp-guests" role="alert" aria-live="polite">Please enter a whole number from 1 to 10.</div>
+            </div>
+          </div>
+
+          <!-- I'll Join For Checkboxes (kept visible & disabled on Decline) -->
+          <div class="form-row" id="events-row">
+            <span class="field-label" id="events-label">I’ll Join For:</span>
+            <div class="events-check-list" role="group" aria-labelledby="events-label">
+              <label class="event-check-row">
+                <input type="checkbox" name="events_attending" value="Drinks" checked>
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="event-mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="7,8 29,8 18,21"/>
+                    <line x1="18" y1="21" x2="18" y2="31"/>
+                    <line x1="12" y1="31" x2="24" y2="31"/>
+                    <line x1="21" y1="12" x2="26" y2="4"/>
+                  </svg>
+                </span>
+                <span class="check-text">Drinks</span>
+              </label>
+
+              <label class="event-check-row">
+                <input type="checkbox" name="events_attending" value="Dinner" checked>
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="event-mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 24 C6 16 11 11 18 11 C25 11 30 16 30 24 Z"/>
+                    <circle cx="18" cy="8.5" r="1.8"/>
+                    <line x1="4" y1="27.5" x2="32" y2="27.5"/>
+                  </svg>
+                </span>
+                <span class="check-text">Dinner</span>
+              </label>
+
+              <label class="event-check-row">
+                <input type="checkbox" name="events_attending" value="Dance" checked>
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="event-mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="18" r="12"/>
+                    <ellipse cx="18" cy="18" rx="6" ry="12"/>
+                    <line x1="18" y1="6" x2="18" y2="30"/>
+                    <line x1="6" y1="18" x2="30" y2="18"/>
+                    <line x1="8" y1="12" x2="28" y2="12"/>
+                    <line x1="8" y1="24" x2="28" y2="24"/>
+                  </svg>
+                </span>
+                <span class="check-text">Dance</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-row form-submit-row">
+            <span class="submit-flare flare-left" aria-hidden="true"></span>
+            <button class="btn-rsvp-submit" type="submit" id="btn-send-rsvp">
+              <span class="btn-rsvp-text">COUNT ME IN</span>
+            </button>
+            <span class="submit-flare flare-right" aria-hidden="true"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         REQUIRED FOOTER (Exact Markup)
+         ======================================================= -->
+    <footer class="footer" style="padding: 8px 12px max(8px, env(safe-area-inset-right, 0px)); text-align: center; border-top: 1px solid rgba(255,30,173,0.28);">
+      <p style="font-size:0.75rem; color:var(--text-muted);">
+        Designed by <a href="https://invitebox.in/" target="_blank" rel="noreferrer" style="color:var(--neon-cyan); text-decoration:none; font-weight:600;">Invite&nbsp;Box</a>
+      </p>
+    </footer>
+
+  </main><!-- /#app -->
+
+  <!-- =========================================================
+       5. FLOATING NEON MUSIC ACTION BUTTON (FAB)
+       ========================================================= -->
+  <button id="mfab" type="button" title="Toggle Background Music" aria-label="Toggle background music" aria-pressed="false">
+    <!-- Muted Icon -->
+    <svg id="icon-off" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+      <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+    </svg>
+    <!-- Playing Icon -->
+    <svg id="icon-on" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="display:none;" aria-hidden="true">
+      <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+    </svg>
+  </button>
+
+  <!-- Background Music Audio -->
+  <audio id="bg-music" loop preload="none" aria-hidden="true">
+    <source src="images/ikoliks_aj-indian-india-hindi-song-music-3922142.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Fancybox 5 Lightbox JS (Deferred) -->
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js" defer></script>
+
+  <!-- Application Logic (Deferred) -->
+  <script src="app.js" defer></script>
+</body>
+</html>
