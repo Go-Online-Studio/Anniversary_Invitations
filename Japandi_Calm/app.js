@@ -12,7 +12,7 @@ const WHATSAPP_PHONE = '918200482291'; // e.g., '919876543210' for India, '15551
 const ASSETS = {
   heroBg: 'images/Sec1.webp',
   introVideo: 'https://res.cloudinary.com/dticzwbrv/video/upload/v1797923755/Gemini_Generated_Video_2937D3a0_iwunbx.mp4',
-  bgMusic: 'images/ikoliks_aj-indian-india-hindi-song-music-3922142.mp3',
+  bgMusic: 'images/Saffron_Sunlight_Ritual.mp3',
   gallery: [
     { src: 'images/photo1.webp', caption: 'Moments — In Stillness & Simple Joy' },
     { src: 'images/photo2.webp', caption: 'Moments — Five Peaceful Years Together' },
