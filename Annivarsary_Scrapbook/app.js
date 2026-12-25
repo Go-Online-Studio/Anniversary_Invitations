@@ -137,7 +137,7 @@ function safePlayVideo() {
   introVideo.muted = false;
   introVideo.volume = 1.0;
 
-  if (bgAudio) {
+  if (bgAudio && !bgAudio.muted) {
     bgAudio.pause();
     bgAudio.currentTime = 0;
   }
@@ -165,7 +165,9 @@ if (tapScreen) {
           bgAudio.muted = false;
           bgAudio.currentTime = 0;
         })
-        .catch(() => {});
+        .catch(() => {
+          bgAudio.muted = false;
+        });
     }
 
     if (introLayer) {
@@ -249,6 +251,7 @@ function revealApp() {
    -------------------------------------------------------------------------- */
 function startBgMusic() {
   if (!bgAudio) return;
+  bgAudio.muted = false;
   bgAudio.volume = 0.5;
   bgAudio.play()
     .then(() => {
@@ -284,6 +287,7 @@ window.toggleMusic = function () {
     isMusicPlaying = false;
     updateFabIcon(false);
   } else {
+    bgAudio.muted = false;
     bgAudio.play()
       .then(() => {
         isMusicPlaying = true;

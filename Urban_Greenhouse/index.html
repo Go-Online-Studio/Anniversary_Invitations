@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Aarav &amp; Meera — 6th Anniversary | Urban Greenhouse</title>
+  <meta name="description" content="Six Years, Still Growing. Join Aarav &amp; Meera in celebrating their 6th Anniversary on 12 December 2026 at 7:00 PM.">
+  <meta name="theme-color" content="#233b28">
+
+  <!-- Open Graph Preview -->
+  <meta property="og:title" content="Aarav &amp; Meera — 6th Anniversary">
+  <meta property="og:description" content="Six Years, Still Growing. 12 DEC 2026 • 7:00 PM">
+  <meta property="og:image" content="images/Sec1.webp">
+  <meta property="og:type" content="website">
+
+  <!-- Preconnect & DNS-Prefetch Origins -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- High-Priority Preloads for First View & Intro -->
+  <link rel="preload" href="images/Sec1.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="https://res.cloudinary.com/dticzwbrv/video/upload/v1798198205/Flowers_Merging_In_Greenhouse_C266a222_daawyf.mp4" as="video" type="video/mp4" fetchpriority="high">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&display=swap" as="style">
+
+  <!-- Google Fonts: Editorial Serif/Italic + Clean Humanist Sans -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&display=swap">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Non-blocking Fancybox 5 Lightbox CSS (Section 3 Gallery) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"></noscript>
+</head>
+<body>
+
+  <!-- =========================================================
+       0. REUSABLE INLINE SVG SYMBOLS (Botanical Leaf Sprig)
+       ========================================================= -->
+  <svg width="0" height="0" style="position: absolute; pointer-events: none;" aria-hidden="true">
+    <defs>
+      <symbol id="leaf-sprig" viewBox="0 0 64 36">
+        <!-- Curved botanical stem -->
+        <path d="M10 30 C22 26, 36 18, 52 9" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        <!-- Top-left leaf pair -->
+        <path d="M22 24 C17 17, 18 10, 24 8 C26 14, 25 20, 22 24 Z" fill="currentColor"/>
+        <!-- Bottom-left leaf -->
+        <path d="M28 21 C31 27, 29 33, 22 34 C21 28, 24 23, 28 21 Z" fill="currentColor"/>
+        <!-- Top-middle leaf -->
+        <path d="M35 17 C31 9, 34 3, 40 2 C41 8, 39 14, 35 17 Z" fill="currentColor"/>
+        <!-- Bottom-middle leaf -->
+        <path d="M40 15 C45 19, 46 25, 41 29 C38 24, 37 18, 40 15 Z" fill="currentColor"/>
+        <!-- Tip leaf -->
+        <path d="M49 10 C53 4, 59 3, 62 6 C58 11, 53 12, 49 10 Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       1. MINIMAL BOTANICAL PRELOADER (#minimal-loader, Max 3.0s)
+       Tracks: Sec1.webp, Google Fonts, Intro Video Readiness
+       ========================================================= -->
+  <div id="minimal-loader" role="status" aria-live="polite" aria-label="Loading invitation">
+    <div class="minimal-loader-inner">
+      <svg class="loader-sprig" viewBox="0 0 64 36" aria-hidden="true">
+        <use href="#leaf-sprig"/>
+      </svg>
+      <div class="loader-monogram">A &amp; M</div>
+      <div class="loader-spinner" aria-hidden="true"></div>
+      <p class="loader-label">6th Anniversary</p>
+      <div class="loader-progress-track">
+        <div class="loader-progress-bar" id="loader-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       2. LANDSCAPE ORIENTATION WARNING
+       Shown only on orientation: landscape & max-height: 500px
+       ========================================================= -->
+  <aside id="landscape-warning" role="alert" aria-live="assertive">
+    <svg class="lw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="5" y="2" width="14" height="20" rx="2.5" ry="2.5"></rect>
+      <line x1="12" y1="18" x2="12.01" y2="18"></line>
+    </svg>
+    <h2 class="lw-title">Rotate to Portrait</h2>
+    <p class="lw-text">This Urban Greenhouse anniversary invitation is designed for vertical mobile viewing. Please rotate your device upright to step inside.</p>
+  </aside>
+
+  <!-- =========================================================
+       3. GLOBAL AMBIENT CANVAS (Sunlit Dust Motes & Floating Leaves)
+       ========================================================= -->
+  <canvas id="global-petals" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       4. INTRO VIDEO LAYER & WHOLE-PAGE TAP-TO-OPEN OVERLAY
+       Uses local images/Dummy.mp4 + silent prime of background music
+       ========================================================= -->
+  <div id="intro-layer" aria-label="Intro Video Invitation">
+    <video id="intro-video" playsinline webkit-playsinline preload="auto" poster="images/Sec1.webp">
+      <source src="https://res.cloudinary.com/dticzwbrv/video/upload/v1798198205/Flowers_Merging_In_Greenhouse_C266a222_daawyf.mp4" type="video/mp4">
+    </video>
+
+    <div class="intro-tap-screen" id="tap-screen" role="button" tabindex="0" aria-label="Tap anywhere to open invitation">
+      <div class="intro-tap-card">
+        <svg class="intro-sprig" viewBox="0 0 64 36" aria-hidden="true">
+          <use href="#leaf-sprig"/>
+        </svg>
+        <p class="intro-subtitle">OUR GARDEN</p>
+        <span class="intro-line" aria-hidden="true"></span>
+        <h1 class="intro-names">Aarav &amp; Meera</h1>
+        <span class="intro-badge">6th Anniversary</span>
+        <p class="intro-tagline">Six Years, Still Growing</p>
+        <span class="btn-tap-begin" aria-hidden="true">
+          <span>Tap to Open Invitation</span>
+        </span>
+        <p class="intro-footnote">Turn on sound for the full sunlit greenhouse experience</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       5. MAIN MOBILE-VERTICAL INVITATION CONTAINER (#app)
+       Max width 480px, container-type: inline-size (all sizing in cqw)
+       ========================================================= -->
+  <main id="app">
+
+    <!-- =======================================================
+         SECTION 1: HERO COVER (Full Visible Viewport Height)
+         Background: images/Sec1.webp
+         ======================================================= -->
+    <section id="sec-hero" class="hero-section" aria-label="Aarav and Meera 6th Anniversary Hero">
+      <img src="images/Sec1.webp" alt="Sunlit urban greenhouse glasshouse archway" class="sec-bg sec-bg-hero" loading="eager" fetchpriority="high" decoding="async">
+
+      <div class="hero-arch-panel">
+        <div class="hero-content">
+          <!-- Top Botanical Sprig -->
+          <svg class="botanical-sprig hero-sprig reveal" viewBox="0 0 64 36" aria-hidden="true">
+            <use href="#leaf-sprig"/>
+          </svg>
+
+          <!-- Heading -->
+          <h2 class="hero-heading reveal">Our Garden</h2>
+
+          <!-- Hairline Forest-Green Divider -->
+          <span class="hairline-divider hero-divider reveal" aria-hidden="true"></span>
+
+          <!-- Couple Names -->
+          <p class="hero-couple-names reveal">Aarav &amp; Meera</p>
+
+          <!-- Terracotta / Peach Pill Badge -->
+          <div class="hero-pill-badge reveal" aria-label="6th Anniversary">
+            <span>6th Anniversary</span>
+          </div>
+
+          <!-- Editorial Italic Headline -->
+          <h1 class="hero-headline reveal">
+            <span>Six Years,</span>
+            <span>Still Growing</span>
+          </h1>
+
+          <!-- Leaf Divider -->
+          <div class="leaf-divider hero-leaf-divider reveal" aria-hidden="true">
+            <span class="leaf-divider-rule"></span>
+            <svg class="leaf-divider-sprig" viewBox="0 0 64 36">
+              <use href="#leaf-sprig"/>
+            </svg>
+            <span class="leaf-divider-rule"></span>
+          </div>
+
+          <!-- Date & Time Pill Border -->
+          <div class="hero-date-pill reveal">
+            <span class="hero-date-text">12 DEC 2026</span>
+            <span class="hero-date-bullet" aria-hidden="true">&bull;</span>
+            <span class="hero-date-text">7:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator (Anchored at bottom of Sec1; fades permanently when scrollY > 60) -->
+      <div id="scroll-indicator" class="scroll-indicator" role="button" tabindex="0" aria-label="Scroll to explore our story">
+        <span>Scroll to Explore</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 2: QUOTE (Strictly 9:16)
+         Background: images/Sec2.webp
+         ======================================================= -->
+    <section id="sec-quote" class="anniv-section" aria-label="From Us Quote">
+      <img src="images/Sec2.webp" alt="Frosted arched glass panel with botanical leaves and candles" class="sec-bg" loading="lazy" decoding="async">
+
+      <div class="quote-overlay">
+        <svg class="botanical-sprig quote-sprig reveal" viewBox="0 0 64 36" aria-hidden="true">
+          <use href="#leaf-sprig"/>
+        </svg>
+
+        <h2 class="section-title quote-title reveal">From Us</h2>
+
+        <span class="hairline-divider quote-divider reveal" aria-hidden="true"></span>
+
+        <blockquote class="quote-text reveal">
+          &ldquo;Like every good garden, our love grew with patience, sunshine and a little chaos. Come celebrate with us.&rdquo;
+        </blockquote>
+
+        <span class="peach-divider quote-peach-divider reveal" aria-hidden="true"></span>
+
+        <svg class="botanical-sprig quote-sprig-bottom reveal" viewBox="0 0 64 36" aria-hidden="true">
+          <use href="#leaf-sprig"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 3: MOMENTS GALLERY (Strictly 9:16)
+         Background: images/Sec3.webp (RGBA with 4 transparent window cutouts!)
+         Photos sit at z-index: 1 behind Sec3.webp (z-index: 2, pointer-events: none)
+         so real greenhouse vines & flowers naturally overlap photo corners.
+         ======================================================= -->
+    <section id="sec-gallery" class="anniv-section" aria-label="Blooming Moments Gallery">
+
+      <!-- 4 Clickable Photo Windows aligned to exact Sec3.webp alpha cutouts -->
+      <div class="moments-collage">
+        <!-- Window 1: Top-Left -->
+        <a href="images/photo1.webp"
+           class="moment-frame moment-frame-1"
+           data-fancybox="gallery"
+           data-caption="Blooming Moments — Sunlight &amp; Laughter Through Six Years"
+           aria-label="Open moment photo 1 in lightbox">
+          <img src="images/photo1.webp" alt="Anniversary Moment 1" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder placeholder-sage" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+              <circle cx="88" cy="30" r="14" fill="#f0c49e" opacity="0.88"/>
+              <path d="M0 84 Q34 52 72 78 T120 68 L120 120 L0 120 Z" fill="#6f846b" opacity="0.65"/>
+              <path d="M0 98 Q42 74 86 94 T120 88 L120 120 L0 120 Z" fill="#2c4a32" opacity="0.72"/>
+            </svg>
+            <span>photo1.webp</span>
+          </div>
+        </a>
+
+        <!-- Window 2: Top-Right -->
+        <a href="images/photo2.webp"
+           class="moment-frame moment-frame-2"
+           data-fancybox="gallery"
+           data-caption="Blooming Moments — Every Season Brighter With You"
+           aria-label="Open moment photo 2 in lightbox">
+          <img src="images/photo2.webp" alt="Anniversary Moment 2" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder placeholder-terracotta" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+              <path d="M26 112 C22 72, 46 34, 82 20 C88 56, 68 96, 26 112 Z" fill="#819679" opacity="0.75"/>
+              <path d="M28 110 C42 78, 60 50, 80 23" stroke="#f7f2e7" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+              <circle cx="34" cy="34" r="10" fill="#e5a97c" opacity="0.55"/>
+            </svg>
+            <span>photo2.webp</span>
+          </div>
+        </a>
+
+        <!-- Window 3: Bottom-Left -->
+        <a href="images/photo3.webp"
+           class="moment-frame moment-frame-3"
+           data-fancybox="gallery"
+           data-caption="Blooming Moments — Growing Roots, Chasing Light"
+           aria-label="Open moment photo 3 in lightbox">
+          <img src="images/photo3.webp" alt="Anniversary Moment 3" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder placeholder-sand" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+              <path d="M96 16 C70 28, 46 58, 30 98" stroke="#9aa893" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+              <path d="M84 26 L62 24 M76 38 L52 38 M66 52 L42 54 M56 66 L36 72 M48 80 L28 88" stroke="#9aa893" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+              <path d="M84 26 L98 42 M76 38 L92 56 M66 52 L82 70 M56 66 L72 84" stroke="#9aa893" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+            </svg>
+            <span>photo3.webp</span>
+          </div>
+        </a>
+
+        <!-- Window 4: Bottom-Right -->
+        <a href="images/photo4.webp"
+           class="moment-frame moment-frame-4"
+           data-fancybox="gallery"
+           data-caption="Blooming Moments — Six Years, Still Growing"
+           aria-label="Open moment photo 4 in lightbox">
+          <img src="images/photo4.webp" alt="Anniversary Moment 4" class="moment-photo" loading="lazy" decoding="async">
+          <div class="moment-placeholder placeholder-bloom" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="48" r="22" fill="#e5a97c" opacity="0.48"/>
+              <path d="M18 112 Q58 62 104 112 Z" fill="#6f846b" opacity="0.55"/>
+              <path d="M0 118 Q40 82 90 118 Z" fill="#2c4a32" opacity="0.42"/>
+            </svg>
+            <span>photo4.webp</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Foreground greenhouse arch frame with transparent window cutouts (pointer-events: none) -->
+      <img src="images/Sec3.webp" alt="Greenhouse wall with four rounded photo window cutouts" class="sec-bg sec-bg-cutout" loading="lazy" decoding="async">
+
+      <!-- Section Heading (sits cleanly inside top arch) -->
+      <header class="gallery-header reveal">
+        <svg class="botanical-sprig gallery-sprig" viewBox="0 0 64 36" aria-hidden="true">
+          <use href="#leaf-sprig"/>
+        </svg>
+        <h2 class="section-title gallery-title">Blooming<br>Moments</h2>
+      </header>
+
+      <!-- One-Time Animated "Tap to open" Hint Badge -->
+      <div class="gallery-tap-hint" id="gallery-tap-hint" role="button" tabindex="0" aria-label="Tap any photo window to open gallery">
+        <span class="tap-hint-dot" aria-hidden="true"></span>
+        <span class="tap-hint-text">Tap to open</span>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 4: TIMELINE / THE DAY (Strictly 9:16)
+         Background: images/Sec4.webp (4 baked-in icons + track + cream pills)
+         ======================================================= -->
+    <section id="sec-timeline" class="anniv-section" aria-label="The Day Timeline">
+      <img src="images/Sec4.webp" alt="Glasshouse timeline panel with four botanical glass rows" class="sec-bg" loading="lazy" decoding="async">
+
+      <header class="timeline-header reveal">
+        <svg class="botanical-sprig timeline-sprig" viewBox="0 0 64 36" aria-hidden="true">
+          <use href="#leaf-sprig"/>
+        </svg>
+        <h2 class="section-title timeline-title">The Day</h2>
+      </header>
+
+      <!-- 4 Schedule entries aligned precisely over the 4 pre-drawn cream pills -->
+      <ol class="timeline-entries">
+        <li class="timeline-entry timeline-entry-1 reveal">
+          <span class="timeline-time">4:00 PM</span>
+          <span class="timeline-label">Welcome Drinks</span>
+        </li>
+        <li class="timeline-entry timeline-entry-2 reveal">
+          <span class="timeline-time">5:00 PM</span>
+          <span class="timeline-label">Garden Toast</span>
+        </li>
+        <li class="timeline-entry timeline-entry-3 reveal">
+          <span class="timeline-time">7:00 PM</span>
+          <span class="timeline-label">Supper Under Glass</span>
+        </li>
+        <li class="timeline-entry timeline-entry-4 reveal">
+          <span class="timeline-time">9:00 PM</span>
+          <span class="timeline-label">Evening Beats</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- =======================================================
+         SECTION 5: VENUE / THE GREENHOUSE (Strictly 9:16)
+         Background: images/Sec5.webp (3 baked-in pills with top-edge icons)
+         ======================================================= -->
+    <section id="sec-venue" class="anniv-section" aria-label="The Greenhouse Venue Details">
+      <img src="images/Sec5.webp" alt="Greenhouse venue arched glass panel with three info pills" class="sec-bg" loading="lazy" decoding="async">
+
+      <header class="venue-header reveal">
+        <svg class="botanical-sprig venue-sprig" viewBox="0 0 64 36" aria-hidden="true">
+          <use href="#leaf-sprig"/>
+        </svg>
+        <h2 class="section-title venue-title">The<br>Greenhouse</h2>
+      </header>
+
+      <!-- 3 Entries aligned inside the 3 pre-drawn pills below the baked-in icons -->
+      <div class="venue-entries">
+        <!-- Row 1: Location (Clickable Google Maps link) -->
+        <a href="https://maps.google.com/?q=123+Celebration+Lane,+Your+City,+ST+12345"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="venue-entry venue-entry-1 venue-entry-link reveal"
+           aria-label="Open 123 Celebration Lane, Your City, ST 12345 in Google Maps">
+          <h3 class="venue-entry-title">
+            Location
+            <svg class="venue-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M8 7h9v9"></path>
+            </svg>
+          </h3>
+          <p class="venue-entry-desc">123 Celebration Lane,<br>Your City, ST 12345</p>
+        </a>
+
+        <!-- Row 2: Parking -->
+        <div class="venue-entry venue-entry-2 reveal">
+          <h3 class="venue-entry-title">Parking</h3>
+          <p class="venue-entry-desc">Free parking on-site</p>
+        </div>
+
+        <!-- Row 3: Accommodation -->
+        <div class="venue-entry venue-entry-3 reveal">
+          <h3 class="venue-entry-title">Accommodation</h3>
+          <p class="venue-entry-desc">Nearby hotels available</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 6: RSVP FORM / SAVE A SEAT (Strictly 9:16)
+         Background: images/Sec6.webp (large rounded frosted panel)
+         ======================================================= -->
+    <section id="sec-rsvp" class="anniv-section" aria-label="Save a Seat RSVP Form">
+      <img src="images/Sec6.webp" alt="Sunlit greenhouse rounded glass RSVP frame" class="sec-bg" loading="lazy" decoding="async">
+
+      <div class="rsvp-panel-overlay reveal">
+        <header class="rsvp-header">
+          <svg class="botanical-sprig rsvp-sprig" viewBox="0 0 64 36" aria-hidden="true">
+            <use href="#leaf-sprig"/>
+          </svg>
+          <h2 class="section-title rsvp-title">Save a Seat</h2>
+        </header>
+
+        <form class="rsvp-form" id="rsvp-form" novalidate>
+          <!-- Name -->
+          <div class="form-row">
+            <label for="rsvp-name" class="field-label">Name</label>
+            <div class="input-capsule" id="capsule-rsvp-name">
+              <input type="text" id="rsvp-name" class="form-input" placeholder="Your Full Name" autocomplete="name" required>
+              <span class="capsule-status-icon" aria-hidden="true"></span>
+              <div class="input-tooltip" id="tooltip-rsvp-name" role="alert" aria-live="polite">Enter 2+ characters</div>
+            </div>
+          </div>
+
+          <!-- Phone Number -->
+          <div class="form-row">
+            <label for="rsvp-phone" class="field-label">Phone Number</label>
+            <div class="input-capsule" id="capsule-rsvp-phone">
+              <input type="tel" id="rsvp-phone" class="form-input" placeholder="Your Phone Number" autocomplete="tel" required>
+              <span class="capsule-status-icon" aria-hidden="true"></span>
+              <div class="input-tooltip" id="tooltip-rsvp-phone" role="alert" aria-live="polite">Enter 7+ phone digits</div>
+            </div>
+          </div>
+
+          <!-- Will you attend? -->
+          <div class="form-row">
+            <span class="field-label" id="attend-label">Will you attend?</span>
+            <div class="attendance-radio-group" role="radiogroup" aria-labelledby="attend-label">
+              <label class="radio-chip active" id="chip-accept">
+                <input type="radio" name="attendance" value="accept" checked>
+                <span class="radio-indicator" aria-hidden="true"></span>
+                <span class="radio-label">Joyfully Accept</span>
+              </label>
+
+              <label class="radio-chip" id="chip-decline">
+                <input type="radio" name="attendance" value="decline">
+                <span class="radio-indicator" aria-hidden="true"></span>
+                <span class="radio-label">Regretfully Decline</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Number of Guests (kept visible & disabled when Decline selected) -->
+          <div class="form-row form-row-inline" id="guests-row">
+            <label for="rsvp-guests" class="field-label field-label-inline">Number of Guests</label>
+            <div class="input-capsule input-capsule-guests" id="capsule-rsvp-guests">
+              <input type="number" id="rsvp-guests" class="form-input form-input-guests" value="2" min="1" max="10" step="1" inputmode="numeric">
+              <span class="capsule-status-icon status-icon-guests" aria-hidden="true"></span>
+              <div class="guest-stepper">
+                <button type="button" class="stepper-btn stepper-up" id="btn-guests-up" aria-label="Increase number of guests">
+                  <svg viewBox="0 0 12 8" fill="currentColor" aria-hidden="true"><polygon points="6,0 12,8 0,8"/></svg>
+                </button>
+                <button type="button" class="stepper-btn stepper-down" id="btn-guests-down" aria-label="Decrease number of guests">
+                  <svg viewBox="0 0 12 8" fill="currentColor" aria-hidden="true"><polygon points="0,0 12,0 6,8"/></svg>
+                </button>
+              </div>
+              <div class="input-tooltip tooltip-guests" id="tooltip-rsvp-guests" role="alert" aria-live="polite">Whole number: 1–10</div>
+            </div>
+          </div>
+
+          <!-- I'll Join For (kept visible & disabled when Decline selected) -->
+          <div class="form-row" id="events-row">
+            <span class="field-label" id="events-label">I&rsquo;ll Join For:</span>
+            <div class="events-check-group" role="group" aria-labelledby="events-label">
+              <label class="event-check-item">
+                <input type="checkbox" name="events_attending" value="Drinks" checked>
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-text">Drinks</span>
+              </label>
+
+              <label class="event-check-item">
+                <input type="checkbox" name="events_attending" value="Dinner" checked>
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-text">Dinner</span>
+              </label>
+
+              <label class="event-check-item">
+                <input type="checkbox" name="events_attending" value="Dance" checked>
+                <span class="custom-checkbox" aria-hidden="true"></span>
+                <span class="check-text">Dance</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-row form-submit-row">
+            <button class="btn-rsvp-submit" type="submit" id="btn-send-rsvp">
+              <span>Save My Seat</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         REQUIRED FOOTER (Exact Markup)
+         ======================================================= -->
+    <footer class="footer">
+      <p>Designed by <a href="https://invitebox.in/" target="_blank" rel="noreferrer" >Invite&nbsp;Box</a></p>
+    </footer>
+
+  </main><!-- /#app -->
+
+  <!-- =========================================================
+       6. FLOATING BOTANICAL MUSIC ACTION BUTTON (#mfab)
+       ========================================================= -->
+  <button id="mfab" type="button" title="Toggle Background Music" aria-label="Toggle background music" aria-pressed="false">
+    <!-- Muted Icon -->
+    <svg id="icon-off" viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true">
+      <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+    </svg>
+    <!-- Playing Icon -->
+    <svg id="icon-on" viewBox="0 0 24 24" width="21" height="21" fill="currentColor" style="display:none;" aria-hidden="true">
+      <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+    </svg>
+  </button>
+
+  <!-- Background Music Audio -->
+  <audio id="bg-music" loop preload="none" aria-hidden="true">
+    <source src="images/Saffron_Sunlight_Ritual.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Fancybox 5 Lightbox JS (Deferred) -->
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js" defer></script>
+
+  <!-- Application Logic (Deferred) -->
+  <script src="app.js" defer></script>
+</body>
+</html>
